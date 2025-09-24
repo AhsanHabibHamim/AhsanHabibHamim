@@ -1,8 +1,8 @@
-```javascript
+```JavaScript
 const thai = {
   name: "Ahsan Habib Hamim"
   pronouns: "he" | "him",
-  code: [Javascript, Node.js, HTML, CSS, Tailwind, MongoDB, Express, Firebase],
+  code: [JavaScript, Node.js, HTML, CSS, Tailwind, MongoDB, Express, Firebase],
   tools: [React, Redux, Node, Storybook, Styled-Components, Jest],
   architecture: ["microservices", "event-driven", "design system pattern"],
   techCommunities: {
@@ -10,7 +10,7 @@ const thai = {
                         member: "Dhaka Polytechnic Institute Computer Club",
                         mentor: "Tech and Code with Ahsan"
                       },
- challenge: "I am doing the #100DaysOfCode challenge focused on react and typescript"
+ challenge: "I am doing the #100DaysOfCode challenge focused on React and TypeScript"
 }
 ```
 
@@ -31,6 +31,8 @@ const thai = {
 - Testing with Jest
 
 ---
+
+![Profile Views](https://komarev.com/ghpvc/?username=AhsanHabibHamim&color=blue)
 
 ## 🧠 Skills
 
