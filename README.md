@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ═════════════════ BANNER ═════════════════ -->
-<img src="./assets/banner.svg" width="100%" alt="Ahsan Habib Hamim - Full-Stack Developer, FastAPI Specialist, Founder @ KinTech" />
+<img src="./banner.svg" width="100%" alt="Ahsan Habib Hamim - Full-Stack Developer, FastAPI Specialist, Founder @ KinTech" />
 
 <br/>
 
