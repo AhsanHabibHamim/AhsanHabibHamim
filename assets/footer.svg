@@ -1,0 +1,13 @@
+<svg width="1280" height="220" viewBox="0 0 1280 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Let's build something great together - KinTech">
+<defs><radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 230) scale(520 190)"><stop stop-color="#C6FF3D" stop-opacity=".30"/><stop offset="1" stop-color="#C6FF3D" stop-opacity="0"/></radialGradient>
+<pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#fff" stroke-opacity=".04"/></pattern>
+<clipPath id="r"><rect width="1280" height="220" rx="26"/></clipPath></defs>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}@keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}.o{animation:f 6s ease-in-out infinite}</style>
+<g clip-path="url(#r)"><rect width="1280" height="220" fill="#0A1F1C"/><rect width="1280" height="220" fill="url(#gr)"/><rect width="1280" height="220" fill="url(#g)"/>
+<circle class="o" cx="120" cy="60" r="60" fill="#C6FF3D" fill-opacity=".07"/><circle class="o" style="animation-delay:2s" cx="1180" cy="150" r="80" fill="#C6FF3D" fill-opacity=".06"/></g>
+<rect x="1" y="1" width="1278" height="218" rx="25" stroke="#C6FF3D" stroke-opacity=".3" stroke-width="2"/>
+<text x="640" y="92" text-anchor="middle" font-size="40" font-weight="800" fill="#F2F6F4">Let's build something <tspan fill="#C6FF3D">great</tspan> together.</text>
+<text x="640" y="128" text-anchor="middle" font-size="16" letter-spacing="3" fill="#8FA8A0">KINTECH  ·  DHAKA, BANGLADESH  ·  THANKS FOR VISITING</text>
+<rect x="480" y="150" width="320" height="40" rx="20" fill="#C6FF3D"/>
+<text x="640" y="176" text-anchor="middle" font-size="15" font-weight="800" letter-spacing=".5" fill="#0A1F1C">ahsanhabibhamim78@gmail.com</text>
+</svg>

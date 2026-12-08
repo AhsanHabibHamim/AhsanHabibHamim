@@ -1,23 +1,23 @@
 <svg width="1280" height="440" viewBox="0 0 1280 440" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t" xmlns:c2pa="http://c2pa.org/manifest">
-<title id="t">Ahsan Habib Hamim - Full-Stack Developer, FastAPI Specialist, Founder at KinTech</title>
+<title id="t">Ahsan Habib Hamim - Full-Stack Developer, FastAPI Specialist, Founder and CEO at KinTech</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="440" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#070b1a"/><stop offset="0.55" stop-color="#150d36"/><stop offset="1" stop-color="#06182b"/>
+    <stop offset="0" stop-color="#061412"/><stop offset="0.55" stop-color="#0A1F1C"/><stop offset="1" stop-color="#0b2a24"/>
   </linearGradient>
   <linearGradient id="name" x1="64" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    <stop offset="0" stop-color="#F2F6F4"/><stop offset="0.55" stop-color="#C6FF3D"/><stop offset="1" stop-color="#7BE0B0"/>
   </linearGradient>
   <linearGradient id="bar" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    <stop offset="0" stop-color="#C6FF3D" stop-opacity="0"/><stop offset="0.5" stop-color="#C6FF3D"/><stop offset="1" stop-color="#7BE0B0" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 40) scale(440)">
-    <stop stop-color="#7c3aed" stop-opacity="0.55"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    <stop stop-color="#C6FF3D" stop-opacity="0.26"/><stop offset="1" stop-color="#C6FF3D" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1120 430) scale(460)">
-    <stop stop-color="#06b6d4" stop-opacity="0.42"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    <stop stop-color="#1fbf8f" stop-opacity="0.42"/><stop offset="1" stop-color="#1fbf8f" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 60) scale(260)">
-    <stop stop-color="#ec4899" stop-opacity="0.28"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    <stop stop-color="#C6FF3D" stop-opacity="0.10"/><stop offset="1" stop-color="#C6FF3D" stop-opacity="0"/>
   </radialGradient>
   <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
     <path d="M40 0H0V40" stroke="#ffffff" stroke-opacity="0.045"/>
@@ -56,69 +56,69 @@
   <rect width="1280" height="440" fill="url(#grid)"/>
 
   <!-- floating orbs & sparkles -->
-  <circle class="f1" cx="700" cy="70" r="46" fill="#7c3aed" fill-opacity="0.16"/>
-  <circle class="f2" cx="1240" cy="250" r="64" fill="#22d3ee" fill-opacity="0.10"/>
-  <circle class="f3" cx="40" cy="380" r="52" fill="#ec4899" fill-opacity="0.10"/>
+  <circle class="f1" cx="700" cy="70" r="46" fill="#C6FF3D" fill-opacity="0.16"/>
+  <circle class="f2" cx="1240" cy="250" r="64" fill="#C6FF3D" fill-opacity="0.10"/>
+  <circle class="f3" cx="40" cy="380" r="52" fill="#C6FF3D" fill-opacity="0.10"/>
   <circle class="tw" cx="620" cy="40" r="2.5" fill="#fff"/>
-  <circle class="tw" style="animation-delay:.8s" cx="740" cy="400" r="2" fill="#a78bfa"/>
-  <circle class="tw" style="animation-delay:1.6s" cx="1180" cy="40" r="2.5" fill="#22d3ee"/>
-  <circle class="tw" style="animation-delay:2.2s" cx="480" cy="410" r="2" fill="#f472b6"/>
+  <circle class="tw" style="animation-delay:.8s" cx="740" cy="400" r="2" fill="#C6FF3D"/>
+  <circle class="tw" style="animation-delay:1.6s" cx="1180" cy="40" r="2.5" fill="#C6FF3D"/>
+  <circle class="tw" style="animation-delay:2.2s" cx="480" cy="410" r="2" fill="#C6FF3D"/>
   <circle class="tw" style="animation-delay:1.2s" cx="1250" cy="410" r="2" fill="#fff"/>
 
   <!-- status pill -->
   <g class="ln">
-    <rect x="64" y="52" width="300" height="34" rx="17" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55"/>
-    <circle class="pl" cx="86" cy="69" r="5" fill="#22c55e"/>
-    <text x="104" y="75" font-size="13" font-weight="600" letter-spacing="2" fill="#86efac">AVAILABLE FOR FREELANCE</text>
+    <rect x="64" y="52" width="300" height="34" rx="17" fill="#C6FF3D" fill-opacity="0.12" stroke="#C6FF3D" stroke-opacity="0.55"/>
+    <circle class="pl" cx="86" cy="69" r="5" fill="#C6FF3D"/>
+    <text x="104" y="75" font-size="13" font-weight="600" letter-spacing="2" fill="#B8F2D0">AVAILABLE FOR FREELANCE</text>
   </g>
 
   <!-- name -->
-  <text class="ln" style="animation-delay:.15s" x="64" y="140" font-size="26" fill="#94a3b8">Hi, I'm</text>
+  <text class="ln" style="animation-delay:.15s" x="64" y="140" font-size="26" fill="#8FA8A0">Hi, I'm</text>
   <text class="ln" style="animation-delay:.3s" x="60" y="212" font-size="68" font-weight="800" fill="url(#name)" filter="url(#glow)">Ahsan Habib Hamim</text>
-  <text class="ln" style="animation-delay:.5s" x="64" y="256" font-size="21" fill="#e2e8f0">Full-Stack Developer  <tspan fill="#a78bfa">•</tspan>  FastAPI Specialist  <tspan fill="#a78bfa">•</tspan>  Founder @ KinTech</text>
+  <text class="ln" style="animation-delay:.5s" x="64" y="256" font-size="20" fill="#F2F6F4">Full-Stack Developer  <tspan fill="#C6FF3D">•</tspan>  FastAPI Specialist  <tspan fill="#C6FF3D">•</tspan>  Founder &amp; CEO @ KinTech</text>
 
   <!-- typing line -->
   <g clip-path="url(#typeclip)">
-    <text class="m" x="64" y="306" font-size="18" fill="#22d3ee">&gt; building fast, scalable web products</text>
+    <text class="m" x="64" y="306" font-size="18" fill="#C6FF3D">&gt; building fast, scalable web products</text>
   </g>
-  <rect class="bk" x="498" y="289" width="10" height="22" fill="#22d3ee"/>
+  <rect class="bk" x="498" y="289" width="10" height="22" fill="#C6FF3D"/>
 
   <!-- chips -->
   <g class="ln" style="animation-delay:.8s" font-size="14" font-weight="600" text-anchor="middle">
-    <rect x="64"  y="338" width="80"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#facc15" stroke-opacity="0.6"/><text x="104" y="361" fill="#fde047">Python</text>
-    <rect x="156" y="338" width="88"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#2dd4bf" stroke-opacity="0.6"/><text x="200" y="361" fill="#5eead4">FastAPI</text>
-    <rect x="256" y="338" width="72"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#22d3ee" stroke-opacity="0.6"/><text x="292" y="361" fill="#67e8f9">React</text>
-    <rect x="340" y="338" width="88"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#e2e8f0" stroke-opacity="0.5"/><text x="384" y="361" fill="#e2e8f0">Next.js</text>
-    <rect x="440" y="338" width="88"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#86efac" stroke-opacity="0.6"/><text x="484" y="361" fill="#86efac">Shopify</text>
-    <rect x="540" y="338" width="104" height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#60a5fa" stroke-opacity="0.6"/><text x="592" y="361" fill="#93c5fd">WordPress</text>
+    <rect x="64"  y="338" width="80"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#C6FF3D" stroke-opacity="0.6"/><text x="104" y="361" fill="#F2F6F4">Python</text>
+    <rect x="156" y="338" width="88"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#C6FF3D" stroke-opacity="0.6"/><text x="200" y="361" fill="#F2F6F4">FastAPI</text>
+    <rect x="256" y="338" width="72"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#C6FF3D" stroke-opacity="0.6"/><text x="292" y="361" fill="#F2F6F4">React</text>
+    <rect x="340" y="338" width="88"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#F2F6F4" stroke-opacity="0.5"/><text x="384" y="361" fill="#F2F6F4">Next.js</text>
+    <rect x="440" y="338" width="88"  height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#B8F2D0" stroke-opacity="0.6"/><text x="484" y="361" fill="#B8F2D0">Shopify</text>
+    <rect x="540" y="338" width="104" height="36" rx="18" fill="#fff" fill-opacity="0.05" stroke="#C6FF3D" stroke-opacity="0.6"/><text x="592" y="361" fill="#F2F6F4">WordPress</text>
   </g>
 
-  <text class="ln" style="animation-delay:1s" x="64" y="406" font-size="14" fill="#64748b" letter-spacing="1">DHAKA, BANGLADESH  ·  KINTECH  ·  CODE AND TECH WITH AHSAN</text>
+  <text class="ln" style="animation-delay:1s" x="64" y="406" font-size="14" fill="#6F8A82" letter-spacing="1">DHAKA, BANGLADESH  ·  KINTECHAGENCY.COM  ·  CODE AND TECH WITH AHSAN</text>
 
   <!-- code window -->
   <g class="f3">
-    <rect x="770" y="60" width="446" height="314" rx="18" fill="#0d1117" fill-opacity="0.92" stroke="#a78bfa" stroke-opacity="0.35"/>
+    <rect x="770" y="60" width="446" height="314" rx="18" fill="#071512" fill-opacity="0.92" stroke="#C6FF3D" stroke-opacity="0.35"/>
     <rect x="770" y="60" width="446" height="44" rx="18" fill="#ffffff" fill-opacity="0.04"/>
     <circle cx="796" cy="82" r="6" fill="#ff5f57"/><circle cx="818" cy="82" r="6" fill="#febc2e"/><circle cx="840" cy="82" r="6" fill="#28c840"/>
-    <text x="993" y="87" font-size="13" fill="#64748b" text-anchor="middle">main.py</text>
+    <text x="993" y="87" font-size="13" fill="#6F8A82" text-anchor="middle">main.py</text>
     <g class="m" font-size="16" xml:space="preserve">
-      <text class="ln" style="animation-delay:.6s" x="796" y="138"><tspan fill="#f472b6">from</tspan> <tspan fill="#67e8f9">fastapi</tspan> <tspan fill="#f472b6">import</tspan> <tspan fill="#fbbf24">FastAPI</tspan></text>
-      <text class="ln" style="animation-delay:.8s" x="796" y="164"><tspan fill="#e2e8f0">app = </tspan><tspan fill="#fbbf24">FastAPI</tspan><tspan fill="#e2e8f0">()</tspan></text>
-      <text class="ln" style="animation-delay:1s" x="796" y="202"><tspan fill="#86efac">@app.get</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fdba74">"/ahsan"</tspan><tspan fill="#e2e8f0">)</tspan></text>
-      <text class="ln" style="animation-delay:1.2s" x="796" y="228"><tspan fill="#f472b6">async def</tspan> <tspan fill="#67e8f9">profile</tspan><tspan fill="#e2e8f0">():</tspan></text>
-      <text class="ln" style="animation-delay:1.4s" x="834" y="254"><tspan fill="#f472b6">return</tspan><tspan fill="#e2e8f0"> {</tspan></text>
-      <text class="ln" style="animation-delay:1.6s" x="854" y="280"><tspan fill="#fdba74">"role"</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"Full-Stack Dev"</tspan><tspan fill="#e2e8f0">,</tspan></text>
-      <text class="ln" style="animation-delay:1.8s" x="854" y="306"><tspan fill="#fdba74">"agency"</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"KinTech"</tspan><tspan fill="#e2e8f0">,</tspan></text>
-      <text class="ln" style="animation-delay:2s" x="854" y="332"><tspan fill="#fdba74">"status"</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"open for work"</tspan></text>
-      <text class="ln" style="animation-delay:2.2s" x="834" y="358"><tspan fill="#e2e8f0">}</tspan></text>
+      <text class="ln" style="animation-delay:.6s" x="796" y="138"><tspan fill="#C6FF3D">from</tspan> <tspan fill="#7BE0B0">fastapi</tspan> <tspan fill="#C6FF3D">import</tspan> <tspan fill="#F2F6F4">FastAPI</tspan></text>
+      <text class="ln" style="animation-delay:.8s" x="796" y="164"><tspan fill="#F2F6F4">app = </tspan><tspan fill="#F2F6F4">FastAPI</tspan><tspan fill="#F2F6F4">()</tspan></text>
+      <text class="ln" style="animation-delay:1s" x="796" y="202"><tspan fill="#B8F2D0">@app.get</tspan><tspan fill="#F2F6F4">(</tspan><tspan fill="#8FD3C0">"/ahsan"</tspan><tspan fill="#F2F6F4">)</tspan></text>
+      <text class="ln" style="animation-delay:1.2s" x="796" y="228"><tspan fill="#C6FF3D">async def</tspan> <tspan fill="#7BE0B0">profile</tspan><tspan fill="#F2F6F4">():</tspan></text>
+      <text class="ln" style="animation-delay:1.4s" x="834" y="254"><tspan fill="#C6FF3D">return</tspan><tspan fill="#F2F6F4"> {</tspan></text>
+      <text class="ln" style="animation-delay:1.6s" x="854" y="280"><tspan fill="#8FD3C0">"role"</tspan><tspan fill="#F2F6F4">: </tspan><tspan fill="#B8F2D0">"Full-Stack Dev"</tspan><tspan fill="#F2F6F4">,</tspan></text>
+      <text class="ln" style="animation-delay:1.8s" x="854" y="306"><tspan fill="#8FD3C0">"agency"</tspan><tspan fill="#F2F6F4">: </tspan><tspan fill="#B8F2D0">"KinTech"</tspan><tspan fill="#F2F6F4">,</tspan></text>
+      <text class="ln" style="animation-delay:2s" x="854" y="332"><tspan fill="#8FD3C0">"status"</tspan><tspan fill="#F2F6F4">: </tspan><tspan fill="#B8F2D0">"open for work"</tspan></text>
+      <text class="ln" style="animation-delay:2.2s" x="834" y="358"><tspan fill="#F2F6F4">}</tspan></text>
     </g>
   </g>
 
   <!-- 200 OK badge -->
   <g class="f1">
-    <rect x="1086" y="340" width="138" height="46" rx="14" fill="#0b1220" stroke="#22c55e" stroke-opacity="0.7"/>
-    <circle class="pl" cx="1108" cy="363" r="5" fill="#22c55e"/>
-    <text class="m" x="1122" y="369" font-size="16" font-weight="700" fill="#4ade80">200 OK</text>
+    <rect x="1086" y="340" width="138" height="46" rx="14" fill="#08170f" stroke="#C6FF3D" stroke-opacity="0.7"/>
+    <circle class="pl" cx="1108" cy="363" r="5" fill="#C6FF3D"/>
+    <text class="m" x="1122" y="369" font-size="16" font-weight="700" fill="#C6FF3D">200 OK</text>
   </g>
 
   <!-- bottom sweep line -->

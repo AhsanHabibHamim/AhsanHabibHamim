@@ -1,0 +1,12 @@
+<svg width="1000" height="72" viewBox="0 0 1000 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contact Me">
+<defs><linearGradient id="l" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#C6FF3D"/><stop offset="1" stop-color="#C6FF3D" stop-opacity="0"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.m{font-family:'Fira Code',Consolas,'Courier New',monospace}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.35}}.d{animation:p 2s ease-in-out infinite}</style>
+<rect x="1" y="1" width="998" height="66" rx="16" fill="#0A1F1C" stroke="#C6FF3D" stroke-opacity=".18" stroke-width="2"/>
+<rect x="20" y="17" width="36" height="36" rx="10" fill="#C6FF3D"/>
+<text x="38" y="41" text-anchor="middle" font-size="15" font-weight="800" fill="#0A1F1C">09</text>
+<text x="74" y="43" font-size="23" font-weight="800" letter-spacing="3" fill="#F2F6F4">CONTACT ME</text>
+<text class="m" x="960" y="41" text-anchor="end" font-size="13" fill="#6F8A82">// contact me</text>
+<circle class="d" cx="978" cy="36" r="4" fill="#C6FF3D"/>
+<rect x="20" y="66" width="960" height="3" rx="1.5" fill="url(#l)"/>
+</svg>
